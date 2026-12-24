@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+hw2/.venv/
+hw2/__pycache__/
+hw2/best_model.pt
+hw2/hw2_submission.zip
+hw2/generations.txt
+hw2/train.log
+hw2/train_resume.log
+hw2/technical_report_figures/
+hw2/make_figures.py
+hw2/make_report.py
+hw2/make_technical_report.py
+hw2/zip_for_submission.sh
+Hw2 .pdf
